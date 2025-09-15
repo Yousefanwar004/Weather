@@ -1,0 +1,150 @@
+nav{
+     background-color: #1E202B;
+
+}
+
+
+.site-title{
+      width: fit-content;
+      font-size: 16px;
+      color: white;
+
+}
+.site-titlee{
+   font-size: 10px;
+ color: #bfc1c8;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link:hover{
+     border: 2px solid;
+     border-radius: 30px;
+     padding: 1px 25px;
+     color: #009ad8;
+     border-color: #009ad8;
+      font-size: 14px;
+      transition: all 0.5s;
+
+
+}
+.navbar-expand-lg .navbar-nav .nav-link{
+     border: 2px solid;
+     border-radius: 30px;
+     padding: 1px 25px;
+     border-color: #1E202B; 
+     color: white;
+     font-size: 14px;
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+    border: 2px solid;
+     border-radius: 30px;
+     padding: 1px 25px;
+     color: #009ad8;
+     border-color: #009ad8;
+      font-size: 14px;
+
+
+
+}
+
+.bg-img{
+      background-image: url(../images/banner.png);
+       height: 30%;
+
+}
+
+#home{
+       height: 100vh;
+       background-color: #009ad8;
+}
+.btn-edit{
+       background-color: #009ad8;
+       border-radius: 30px;
+       padding: 10px 35px;
+       color: white;
+       border: none;
+       right: 7px;
+       top: 5px;
+}
+
+.form-edit{
+        width: 100%;
+        padding: 15px 50px 15px 15px;
+        border-radius: 30px;
+        background-color: #1e202b;
+        border: none;
+        color: white;
+        
+}
+.form-edit:focus{
+        border: none;
+        outline: none;
+
+}
+.weather-table{
+  background-color: #1E202B;
+
+}
+.edit-color{
+       background-color: rgba(0, 0, 0, 0.1);;
+}
+.edit2-color{
+  background-color: #222530;
+
+}
+.card-body.bg-edit{
+       background-color: #262936;
+}
+
+
+.card{
+       background-color: #323544;
+}
+
+.location{
+  font-weight: 400;
+  font-size: 18px;
+
+}
+.d1 .degree{
+       font-weight: 700;
+       font-size: 80px;
+
+}
+.d2 .degree{
+       font-size: 24px;
+       font-weight: 700;
+}
+
+.forecast-content span img{
+        margin-right: 8px;
+
+}
+footer{
+  background-color: #262936;
+
+}
+ .social-links a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #1e202b;
+    color: #009ad8;
+    text-align: center;
+    line-height: 2;
+    font-size: 20px;
+    transition: all 0.5s;
+}
+ .social-links a:hover{
+       background-color: #009ad8;
+       color: white;
+
+ }
+ .move{
+      
+       bottom: 40px;
+
+ }
+ .custom{
+       color: #009ad8;
+ }
+
